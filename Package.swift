@@ -15,8 +15,8 @@ let package = Package(
     targets: [
         .binaryTarget(
             name: "HyperPasskeys",
-            url: "https://public.releases.juspay.in/release/ios/hyper-sdk/2.2.10/HyperPasskeys.zip",
-            checksum: "81fece2c6362598e61cd06b040a496da805a590c5f3edb5b7292cd3850c5743a"
+            url: "https://public.releases.juspay.in/release/ios/hyper-sdk/2.2.10.1/HyperPasskeys.zip",
+            checksum: "7f04856e353d13a40e38e5fee3a5befd546e3f9c83ac63b8b246eadecdc58547"
         )
     ]
 )
